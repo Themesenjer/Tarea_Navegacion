@@ -1,0 +1,35 @@
+name: navegacion_app
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  # Se recomienda usar la versión estable más reciente (>=3.0.0)
+  # Dejamos ^3.7.2 para mantener tu configuración original, pero modernizamos el resto.
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Dependencia para usar las fuentes en main.dart
+  google_fonts: ^6.2.1 
+
+  # Se recomienda usar la versión más reciente de cupertino_icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Usamos la versión de lints que estás usando, ya que está actualizada
+  flutter_lints: ^5.0.0
+
+flutter:
+  # Esta línea debe tener 2 espacios de sangría
+  uses-material-design: true
+
+  # La sección de assets también debe tener 2 espacios de sangría
+  assets:
+    # Esta línea (la ruta) DEBE tener exactamente 4 espacios de sangría
+    - assets/images/ 
